@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOFUR | Home Furniture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="app-header">
+    <h1>🪑 HOFUR</h1>
+    <p>Home • Comfort • Style</p>
+    <small>Your Home Furniture Store</small>
+</header>
+
+<main class="home-content">
+
+    <section class="welcome">
+        <h2>Welcome to HOFUR!</h2>
+        <p>Make your home beautiful with stylish and comfortable furniture.</p>
+        <a href="project.html#products" class="main-button">
+            Shop Now
+        </a>
+    </section>
+
+    <h2 class="section-title">Featured Furniture</h2>
+
+    <div class="products">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600"
+                 alt="Modern Sofa">
+            <h3>Modern Sofa</h3>
+            <p>₱12,500</p>
+            <button data-action="add" data-id="1">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1499933374294-4584851497cc?w=600"
+                 alt="Wooden Table">
+            <h3>Wooden Table</h3>
+            <p>₱5,500</p>
+            <button data-action="add" data-id="3">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <section class="about">
+        <h2>About HOFUR</h2>
+        <p>
+            HOFUR provides affordable and modern furniture
+            to make your home comfortable and beautiful.
+        </p>
+    </section>
+
+</main>
+
+<nav class="bottom-nav">
+    <a class="active" href="index.html">
+        🏠<span>Home</span>
+    </a>
+    <a href="project.html#products">
+        🪑<span>Menu</span>
+    </a>
+    <a href="project.html#cart">
+        🛒<span>Cart</span>
+    </a>
+    <button type="button" data-action="account">
+        👤<span id="accountLabel">Login</span>
+    </button>
+</nav>
+
+<!-- LOGIN -->
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <button class="close" data-action="close-modal">×</button>
+        <h2>Login to HOFUR</h2>
+
+        <form id="loginForm">
+            <input type="email" id="loginEmail"
+                   placeholder="Email" required>
+            <input type="password" id="loginPassword"
+                   placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+
+        <p>Don't have an account?</p>
+        <button class="text-button" data-action="open-signup">
+            Sign Up
+        </button>
+    </div>
+</div>
+
+<!-- SIGN UP -->
+<div class="modal" id="signupModal">
+    <div class="modal-content">
+        <button class="close" data-action="close-modal">×</button>
+        <h2>Create Account</h2>
+
+        <form id="signupForm">
+            <input type="text" id="signupName"
+                   placeholder="Full Name" required>
+            <input type="email" id="signupEmail"
+                   placeholder="Email" required>
+            <input type="password" id="signupPassword"
+                   placeholder="Password (minimum 6 characters)"
+                   minlength="6" required>
+            <button type="submit">Create Account</button>
+        </form>
+
+        <p>Already have an account?</p>
+        <button class="text-button" data-action="open-login">
+            Login
+        </button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

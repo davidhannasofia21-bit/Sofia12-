@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOFUR | Products and Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="app-header">
+    <h1>🪑 HOFUR</h1>
+    <p>Home • Comfort • Style</p>
+    <small>Your Home Furniture Store</small>
+</header>
+
+<main class="shopping-content">
+  <!-- LOGIN -->
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <button class="close" data-action="close-modal">×</button>
+        <h2>Login to HOFUR</h2>
+
+        <form id="loginForm">
+            <input type="email" id="loginEmail"
+                   placeholder="Email" required>
+            <input type="password" id="loginPassword"
+                   placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+
+        <p>Don't have an account?</p>
+        <button class="text-button" data-action="open-signup">
+            Sign Up
+        </button>
+    </div>
+</div>
+
+<!-- SIGN UP -->
+<div class="modal" id="signupModal">
+    <div class="modal-content">
+        <button class="close" data-action="close-modal">×</button>
+        <h2>Create Account</h2>
+
+        <form id="signupForm">
+            <input type="text" id="signupName"
+                   placeholder="Full Name" required>
+            <input type="email" id="signupEmail"
+                   placeholder="Email" required>
+            <input type="password" id="signupPassword"
+                   placeholder="Password (minimum 6 characters)"
+                   minlength="6" required>
+            <button type="submit">Create Account</button>
+        </form>
+
+        <p>Already have an account?</p>
+        <button class="text-button" data-action="open-login">
+            Login
+        </button>
+    </div>
+</div>
+
+    <!-- PRODUCTS -->
+    <section id="products">
+        <h2 class="section-title">Our Furniture Collection 🪑</h2>
+        <p>Choose your favorite furniture.</p>
+
+        <div class="products">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600"
+                     alt="Modern Sofa">
+                <h3>Modern Sofa</h3>
+                <p>₱12,500</p>
+                <button data-action="add" data-id="1">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600"
+                     alt="Bedroom Set">
+                <h3>Bedroom Set</h3>
+                <p>₱18,000</p>
+                <button data-action="add" data-id="2">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1499933374294-4584851497cc?w=600"
+                     alt="Wooden Table">
+                <h3>Wooden Table</h3>
+                <p>₱5,500</p>
+                <button data-action="add" data-id="3">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600"
+                     alt="Comfortable Bed">
+                <h3>Comfortable Bed</h3>
+                <p>₱15,000</p>
+                <button data-action="add" data-id="4">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=600"
+                     alt="Dining Chair">
+                <h3>Dining Chair</h3>
+                <p>₱2,500</p>
+                <button data-action="add" data-id="5">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=600"
+                     alt="Study Desk">
+                <h3>Study Desk</h3>
+                <p>₱4,500</p>
+                <button data-action="add" data-id="6">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SHOPPING CART -->
+    <section class="cart-section" id="cart">
+
+        <h2>My Cart 🛒</h2>
+
+        <div id="cartItems">
+            Your cart is empty.
+        </div>
+
+        <div class="order-summary">
+
+            <p>
+                Subtotal:
+                <strong>₱<span id="subtotal">0</span></strong>
+            </p>
+
+            <p>
+                Delivery Fee:
+                <strong>FREE</strong>
+            </p>
+
+            <h2>
+                Total: ₱<span id="total">0</span>
+            </h2>
+
+            <button class="order-button" data-action="checkout">
+                Place Order
+            </button>
+
+            <button class="clear-button" data-action="clear-cart">
+                Clear Cart
+            </button>
+
+        </div>
+    </section>
+
+</main>
+
+<nav class="bottom-nav">
+    <a href="index.html">
+        🏠<span>Home</span>
+    </a>
+    <a href="#products">
+        🪑<span>Menu</span>
+    </a>
+    <a class="active" href="#cart">
+        🛒<span>Cart</span>
+    </a>
+    <button type="button" data-action="account">
+        👤<span id="accountLabel">Login</span>
+    </button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
